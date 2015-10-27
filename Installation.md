@@ -55,6 +55,23 @@
     RESTCLIENTS_CANVAS_HOST="https://canvas.uw.edu"     
     RESTCLIENTS_CANVAS_OAUTH_BEARER="_your canvas oauth bearer token_"
 
+    You'll probably need to setup a ca-bundle file - there should probably be documentation about that.
+    RESTCLIENTS_CA_BUNDLE="/path/to/file/that-includes-the-right-ca-for-canvas"
+
     This page documents how to get a token: https://canvas.instructure.com/doc/api/file.oauth.html
 
+## Configuring the courses
+    To configure the current term:
 
+    ANALYTICS_TERM_SIS_ID = "2015-autumn"                                           
+    # FirstDay                                                                      
+    ANALYTICS_TERM_START_DATE = "2015-09-30"                                        
+    # LastFinalExamDay                                                              
+    ANALYTICS_TERM_END_DATE = "2015-12-18"  
+
+    To configure the courses loaded:
+    ANALYTICS_SIS_COURSE_IDS = []
+    # A list like                                                                   
+    # ['2015-winter-TRAIN-101-A',                                                   
+    #  '2015-winter-TRAIN-101-B',                                                   
+    #  '2015-winter-TRAIN-201-A']  
