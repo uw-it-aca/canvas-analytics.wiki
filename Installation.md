@@ -1,11 +1,11 @@
 
-Prerequisites
+## Prerequisites
 
     A Python installation (2.7 or greater)
     pip or easy_install
     git
 
-Step-by-step
+## Step-by-step
 
     If you don't have it already, install virtualenv:
 
@@ -46,4 +46,15 @@ Step-by-step
 
     $ python manage.py syncdb
     $ python manage.py migrate
+
+## Configuring Canvas Access
+
+    Add the following to your project/settings.py file:
+
+    RESTCLIENTS_CANVAS_DAO_CLASS = 'restclients.dao_implementation.canvas.Live'     
+    RESTCLIENTS_CANVAS_HOST="https://canvas.uw.edu"     
+    RESTCLIENTS_CANVAS_OAUTH_BEARER="_your canvas oauth bearer token_"
+
+    This page documents how to get a token: https://canvas.instructure.com/doc/api/file.oauth.html
+
 
